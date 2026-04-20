@@ -1,0 +1,9 @@
+
+Student ID: TUPM-25-3228
+Name: Juliana C. Fernandez
+Original File: intro.txt
+Backup File: intro_TUPM-25-3228_20260413_211529.txt
+Timestamp: 20260413_211529
+Size: 41 bytes
+Path: Documents/Activity_5_Exercises\backup_TUPM-25-3228\intro_TUPM-25-3228_20260413_211529.txt
+------------------------
